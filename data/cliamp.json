@@ -378,5 +378,10 @@
     "version": "2.4.1",
     "srcHash": "sha256-26wxzMd9Sidpk4Hmz+v0I31fFzoBvZCz25PCqcEMT40=",
     "vendorHash": "sha256-QKCuGXw/I3Gp0c0mXvL6GsON5FEa7m9yNE0tNGfGibg="
+  },
+  {
+    "version": "2.5.0",
+    "srcHash": "sha256-ESxIsVzJvtgvyHKldb7wlQnfrTnavUT6/oqal4KWCs0=",
+    "vendorHash": "sha256-pjIjLm8pnegxk5+FI9zElYKf7AHitSrc4AKMD67kOwQ="
   }
 ]
