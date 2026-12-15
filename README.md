@@ -96,4 +96,4 @@ This runs automatically every two hours via GitHub Actions.
 
 ## Current version
 
-cliamp [v2.5.0](https://github.com/bjarneo/cliamp/releases/tag/v2.5.0)
+cliamp [v3.0.0](https://github.com/bjarneo/cliamp/releases/tag/v3.0.0)
