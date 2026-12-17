@@ -388,5 +388,10 @@
     "version": "3.0.0",
     "srcHash": "sha256-Gtxly76K+hCqU29XoVNpZRSkmOvJJeVvLc6iJKljrM8=",
     "vendorHash": "sha256-I1Yod4wQibzY/czbT8jhATSw3I5jeWIdnwUul1sJBKY="
+  },
+  {
+    "version": "3.0.2",
+    "srcHash": "sha256-CfeUDKNxYH+qrJ3MvteiwFwwn371AviyahZ9WM969aQ=",
+    "vendorHash": "sha256-I1Yod4wQibzY/czbT8jhATSw3I5jeWIdnwUul1sJBKY="
   }
 ]
